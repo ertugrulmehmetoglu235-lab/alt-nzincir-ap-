@@ -1,25 +1,25 @@
 {
   "_meta": {
-    "updated_at": "2026-12-11T21:12:05.756Z",
+    "updated_at": "2026-12-12T11:03:24.941Z",
     "source": "GitHub Actions / fetch_current.js"
   },
   "gram-altin": {
     "name": "Gram Altın",
     "code": "GRAM",
     "type": "gold",
-    "current": 6124.48,
-    "selling": 6124.48,
-    "buying": 6123.48,
+    "current": 6125,
+    "selling": 6125,
+    "buying": 6123.95,
     "change": 0.95
   },
   "ons": {
     "name": "Ons Altın",
     "code": "ONS",
     "type": "gold",
-    "current": 190518.34,
-    "selling": 190518.34,
-    "buying": 190487.1,
-    "change": 0.74
+    "current": 190539.98,
+    "selling": 190539.98,
+    "buying": 190507.21,
+    "change": 0.75
   },
   "ceyrek-altin": {
     "name": "Çeyrek Altın",
@@ -88,9 +88,9 @@
     "name": "Gram Has Altın",
     "code": "HAS",
     "type": "gold",
-    "current": 6093.86,
-    "selling": 6093.86,
-    "buying": 6092.86,
+    "current": 6094.38,
+    "selling": 6094.38,
+    "buying": 6093.33,
     "change": 0.95
   },
   "14-ayar-altin": {
@@ -133,18 +133,18 @@
     "name": "Gram Platin",
     "code": "PLATIN",
     "type": "commodity",
-    "current": 2145.25,
-    "selling": 2145.25,
-    "buying": 2140.97,
+    "current": 2145.29,
+    "selling": 2145.29,
+    "buying": 2141.16,
     "change": -0.62
   },
   "USD": {
     "name": "ABD Doları",
     "code": "USD",
     "type": "currency",
-    "current": 51.2091,
-    "selling": 51.2091,
-    "buying": 51.1953,
+    "current": 51.2101,
+    "selling": 51.2101,
+    "buying": 51.1934,
     "change": 0.2
   },
   "EUR": {
@@ -169,18 +169,18 @@
     "name": "İsviçre Frangı",
     "code": "CHF",
     "type": "currency",
-    "current": 59.3402,
-    "selling": 59.3402,
-    "buying": 59.2989,
+    "current": 59.3396,
+    "selling": 59.3396,
+    "buying": 59.2997,
     "change": 0.58
   },
   "CAD": {
     "name": "Kanada Doları",
     "code": "CAD",
     "type": "currency",
-    "current": 35.6198,
-    "selling": 35.6198,
-    "buying": 35.5999,
+    "current": 35.6163,
+    "selling": 35.6163,
+    "buying": 35.5993,
     "change": 0.44
   },
   "RUB": {
@@ -223,10 +223,10 @@
     "name": "SEK",
     "code": "SEK",
     "type": "currency",
-    "current": 4.9006,
-    "selling": 4.9006,
+    "current": 4.9009,
+    "selling": 4.9009,
     "buying": 4.8972,
-    "change": 0.64
+    "change": 0.65
   },
   "NOK": {
     "name": "NOK",
@@ -268,18 +268,18 @@
     "name": "BHD",
     "code": "BHD",
     "type": "currency",
-    "current": 135.8548,
-    "selling": 135.8548,
-    "buying": 135.8182,
+    "current": 135.8574,
+    "selling": 135.8574,
+    "buying": 135.8131,
     "change": 0.23
   },
   "LYD": {
     "name": "LYD",
     "code": "LYD",
     "type": "currency",
-    "current": 7.8934,
-    "selling": 7.8934,
-    "buying": 7.8913,
+    "current": 7.8935,
+    "selling": 7.8935,
+    "buying": 7.891,
     "change": 0.86
   },
   "SAR": {
@@ -304,9 +304,9 @@
     "name": "İsrail Şekeli",
     "code": "ILS",
     "type": "currency",
-    "current": 15.4295,
-    "selling": 15.4295,
-    "buying": 15.4254,
+    "current": 15.4294,
+    "selling": 15.4294,
+    "buying": 15.4243,
     "change": 0.33
   },
   "INR": {
@@ -322,9 +322,9 @@
     "name": "MXN",
     "code": "MXN",
     "type": "currency",
-    "current": 2.5794,
-    "selling": 2.5794,
-    "buying": 2.5787,
+    "current": 2.5795,
+    "selling": 2.5795,
+    "buying": 2.5786,
     "change": 1.07
   },
   "HUF": {
@@ -334,16 +334,16 @@
     "current": 0.1501,
     "selling": 0.1501,
     "buying": 0.1501,
-    "change": 0.85
+    "change": 0.84
   },
   "NZD": {
     "name": "NZD",
     "code": "NZD",
     "type": "currency",
-    "current": 27.5614,
-    "selling": 27.5614,
-    "buying": 27.554,
-    "change": 0.77
+    "current": 27.5605,
+    "selling": 27.5605,
+    "buying": 27.5515,
+    "change": 0.76
   },
   "BRL": {
     "name": "BRL",
@@ -351,8 +351,8 @@
     "type": "currency",
     "current": 8.8991,
     "selling": 8.8991,
-    "buying": 8.8967,
-    "change": 0.57
+    "buying": 8.8962,
+    "change": 0.56
   },
   "IDR": {
     "name": "IDR",
@@ -369,16 +369,16 @@
     "type": "currency",
     "current": 2.2554,
     "selling": 2.2554,
-    "buying": 2.2548,
-    "change": 0.55
+    "buying": 2.2547,
+    "change": 0.54
   },
   "PLN": {
     "name": "PLN",
     "code": "PLN",
     "type": "currency",
-    "current": 12.3634,
-    "selling": 12.3634,
-    "buying": 12.36,
+    "current": 12.3636,
+    "selling": 12.3636,
+    "buying": 12.3596,
     "change": 0.76
   },
   "RON": {
@@ -421,26 +421,26 @@
     "name": "Azerbaycan Manatı",
     "code": "AZN",
     "type": "currency",
-    "current": 30.123,
-    "selling": 30.123,
-    "buying": 30.1149,
+    "current": 30.1236,
+    "selling": 30.1236,
+    "buying": 30.1138,
     "change": 0.2
   },
   "BAM": {
     "name": "BAM",
     "code": "BAM",
     "type": "currency",
-    "current": 28.3566,
-    "selling": 28.3566,
-    "buying": 28.3489,
+    "current": 28.3571,
+    "selling": 28.3571,
+    "buying": 28.3479,
     "change": -0.16
   },
   "CLP": {
     "name": "CLP",
     "code": "CLP",
     "type": "currency",
-    "current": 0.05,
-    "selling": 0.05,
+    "current": 0.0501,
+    "selling": 0.0501,
     "buying": 0.05,
     "change": 1.75
   },
@@ -468,7 +468,7 @@
     "type": "currency",
     "current": 0.3684,
     "selling": 0.3684,
-    "buying": 0.3683,
+    "buying": 0.3682,
     "change": 0.1
   },
   "EGP": {
@@ -477,17 +477,17 @@
     "type": "currency",
     "current": 0.9441,
     "selling": 0.9441,
-    "buying": 0.9439,
+    "buying": 0.9438,
     "change": 0.18
   },
   "HKD": {
     "name": "HKD",
     "code": "HKD",
     "type": "currency",
-    "current": 6.5399,
-    "selling": 6.5399,
-    "buying": 6.5382,
-    "change": 0.25
+    "current": 6.5401,
+    "selling": 6.5401,
+    "buying": 6.5379,
+    "change": 0.24
   },
   "ISK": {
     "name": "ISK",
@@ -538,9 +538,9 @@
     "name": "MAD",
     "code": "MAD",
     "type": "currency",
-    "current": 5.0175,
-    "selling": 5.0175,
-    "buying": 5.0161,
+    "current": 5.0176,
+    "selling": 5.0176,
+    "buying": 5.016,
     "change": 0.25
   },
   "MDL": {
@@ -549,15 +549,15 @@
     "type": "currency",
     "current": 2.7541,
     "selling": 2.7541,
-    "buying": 2.7533,
+    "buying": 2.7532,
     "change": -0.5
   },
   "MKD": {
     "name": "MKD",
     "code": "MKD",
     "type": "currency",
-    "current": 0.8971,
-    "selling": 0.8971,
+    "current": 0.8972,
+    "selling": 0.8972,
     "buying": 0.8969,
     "change": 0.1
   },
@@ -565,27 +565,27 @@
     "name": "MYR",
     "code": "MYR",
     "type": "currency",
-    "current": 12.273,
-    "selling": 12.273,
-    "buying": 12.2697,
+    "current": 12.2732,
+    "selling": 12.2732,
+    "buying": 12.2692,
     "change": -0.42
   },
   "OMR": {
     "name": "OMR",
     "code": "OMR",
     "type": "currency",
-    "current": 133.1836,
-    "selling": 133.1836,
-    "buying": 133.1477,
+    "current": 133.1862,
+    "selling": 133.1862,
+    "buying": 133.1428,
     "change": 0.2
   },
   "PEN": {
     "name": "PEN",
     "code": "PEN",
     "type": "currency",
-    "current": 14.7619,
-    "selling": 14.7619,
-    "buying": 14.7579,
+    "current": 14.7622,
+    "selling": 14.7622,
+    "buying": 14.7574,
     "change": 0.12
   },
   "PHP": {
@@ -594,7 +594,7 @@
     "type": "currency",
     "current": 0.7991,
     "selling": 0.7991,
-    "buying": 0.7989,
+    "buying": 0.7988,
     "change": 0.39
   },
   "PKR": {
@@ -628,17 +628,17 @@
     "name": "SGD",
     "code": "SGD",
     "type": "currency",
-    "current": 39.4736,
-    "selling": 39.4736,
-    "buying": 39.463,
+    "current": 39.4744,
+    "selling": 39.4744,
+    "buying": 39.4615,
     "change": 0.24
   },
   "SYP": {
     "name": "SYP",
     "code": "SYP",
     "type": "currency",
-    "current": 0.4197,
-    "selling": 0.4197,
+    "current": 0.4198,
+    "selling": 0.4198,
     "buying": 0.4196,
     "change": 0.21
   },
@@ -646,8 +646,8 @@
     "name": "THB",
     "code": "THB",
     "type": "currency",
-    "current": 1.5075,
-    "selling": 1.5075,
+    "current": 1.5076,
+    "selling": 1.5076,
     "buying": 1.5071,
     "change": 0.5
   },
@@ -657,8 +657,8 @@
     "type": "currency",
     "current": 1.549,
     "selling": 1.549,
-    "buying": 1.5486,
-    "change": 0.24
+    "buying": 1.5485,
+    "change": 0.23
   },
   "UAH": {
     "name": "UAH",
@@ -673,27 +673,27 @@
     "name": "UYU",
     "code": "UYU",
     "type": "currency",
-    "current": 1.2396,
-    "selling": 1.2396,
-    "buying": 1.2393,
+    "current": 1.2397,
+    "selling": 1.2397,
+    "buying": 1.2392,
     "change": 0.13
   },
   "GEL": {
     "name": "GEL",
     "code": "GEL",
     "type": "currency",
-    "current": 19.6958,
-    "selling": 19.6958,
-    "buying": 19.6905,
+    "current": 19.6962,
+    "selling": 19.6962,
+    "buying": 19.6898,
     "change": -0.18
   },
   "TND": {
     "name": "TND",
     "code": "TND",
     "type": "currency",
-    "current": 16.7186,
-    "selling": 16.7186,
-    "buying": 16.7141,
+    "current": 16.7189,
+    "selling": 16.7189,
+    "buying": 16.7135,
     "change": 1.74
   },
   "BGN": {
